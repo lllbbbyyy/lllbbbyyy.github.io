@@ -32,6 +32,7 @@ You can view my Chinese resume here: [Resume](./_pages/resume-boyuli.pdf)
 
 # 🔥 News
 
+- *2026.12*: &nbsp;🎉🎉 A paper is accepted by the the Forty-First AAAI Conference on Artificial Intelligence (AAAI). _(CCF A)_
 - *2026.11*: &nbsp;🎉🎉 A paper is accepted by the IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD). _(CCF A)_
 - *2026.09*: &nbsp;🎉🎉 A paper is accepted by the Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS). _(CCF A)_
 - *2026.02*: &nbsp;🎉🎉 A paper is accepted by the Proceedings of the 63st ACM/IEEE Design Automation Conference (DAC). _(CCF A)_
@@ -146,6 +147,20 @@ Qianyue Cao, Zongwei Zhu*, **Boyu Li**, et al.
 - Federated Fine-Tuning
 - Memory-efficient computing
 - Progressive training
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">BitLens-QAT</div><a href="images/BitLens-QAT.png" class="image-popup"><img src="images/BitLens-QAT.png" alt="BitLens-QAT 方法框架" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+[BitLens-QAT: Aligning Data, Block Grouping, and Objectives with Quantization-Induced Errors for Efficient Sub-4-Bit QAT](). AAAI 2027.
+
+Qianyue Cao, Zirui Lian*, Jing Cao, **Boyu Li**, et al.
+
+**Keywords**
+- Quantization-aware Training
+- Sub-4-bit Compression
 
 </div>
 </div>
